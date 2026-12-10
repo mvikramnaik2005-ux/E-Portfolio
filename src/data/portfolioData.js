@@ -166,6 +166,57 @@ export const portfolioData = {
    */
   projects: [
     {
+      id: 'ideaforge-ai',
+      title: 'IdeaForge AI – An AI-Powered Project Idea Generator',
+      shortTitle: 'IdeaForge AI',
+      projectType: 'AI-Powered Web Application',
+      role: 'Database Architecture',
+      contribution:
+        'Contributed to the database design and architecture for the project using Supabase and PostgreSQL.',
+      description:
+        'IdeaForge AI is an AI-powered platform designed to help students, developers, and innovators discover creative and practical project ideas using Artificial Intelligence.',
+      features: [
+        "Generates personalized project ideas based on users' interests, skills, and available resources.",
+        'Analyzes project originality using AI-powered web research.',
+        'Helps users improve and refine existing project ideas.',
+        'Generates technical development blueprints to guide project implementation.',
+        'Evaluates project suitability through an AI-powered recommendation system.',
+      ],
+      techStack: [
+        'React',
+        'TypeScript',
+        'Vite',
+        'Supabase',
+        'PostgreSQL',
+        'Google Gemini API',
+        'Tavily API',
+        'Git',
+        'GitHub',
+      ],
+      screenshots: [
+        {
+          src: '/projects/ideaforge-home.jpg',
+          label: 'Landing View',
+          alt: 'IdeaForge AI landing page interface',
+        },
+        {
+          src: '/projects/ideaforge-discovery.jpg',
+          label: 'Project Discovery',
+          alt: 'IdeaForge AI multi-step project discovery workflow',
+        },
+        {
+          src: '/projects/ideaforge-recommendations.jpg',
+          label: 'Recommendations',
+          alt: 'IdeaForge AI personalized project recommendations view',
+        },
+      ],
+      icon: 'Sparkles',
+      repoUrl: null,
+      liveDemoUrl: 'https://idea-forge-ai-orpin.vercel.app/',
+      isPlaceholder: false,
+      featured: true,
+    },
+    {
       id: 'ai-project-idea-generator',
       title: 'AI-Powered Project Idea Generator',
       description:
